@@ -1,0 +1,177 @@
+[hidden]{display:none!important;}
+
+.poem-copy .wish-signature{
+  margin-top:.9em;
+  text-align:right;
+  color:var(--pink-soft);
+  font-size:.94em;
+}
+
+#share-edit-button{
+  position:fixed;
+  left:max(14px,env(safe-area-inset-left));
+  bottom:max(14px,env(safe-area-inset-bottom));
+  z-index:20;
+  min-height:44px;
+  padding:0 14px;
+  border:1px solid #c68da77d;
+  border-radius:8px;
+  background:#171019bd;
+  color:var(--pink-soft);
+  font:500 13px "Noto Serif SC",serif;
+  cursor:pointer;
+  backdrop-filter:blur(12px);
+}
+
+#share-edit-button:hover,
+#share-edit-button:focus-visible{
+  border-color:var(--pink-soft);
+  color:var(--white);
+}
+
+#sound-toggle{z-index:20;backdrop-filter:blur(12px);}
+
+#customizer-backdrop{
+  position:fixed;
+  inset:0;
+  z-index:30;
+  background:#030208a8;
+  backdrop-filter:blur(4px);
+}
+
+#customizer{
+  position:fixed;
+  z-index:31;
+  top:12px;
+  right:12px;
+  bottom:12px;
+  width:min(430px,calc(100% - 24px));
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  color:#f9eff6;
+  border:1px solid #76566f;
+  border-radius:14px;
+  background:linear-gradient(155deg,#251c2cf7,#13111cf7 70%);
+  box-shadow:0 24px 70px #000a;
+  font:14px/1.5 system-ui,"PingFang SC",sans-serif;
+}
+
+.customizer-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:18px 18px 14px;
+  border-bottom:1px solid #61495f80;
+}
+
+.customizer-head h2{
+  margin:0;
+  font:600 21px/1.2 "Songti SC",STSong,serif;
+  letter-spacing:.04em;
+}
+
+.customizer-close{
+  width:38px;
+  height:38px;
+  border:1px solid #654c63;
+  border-radius:8px;
+  background:#17131f;
+  color:#e7cfe0;
+  font:22px/1 system-ui,sans-serif;
+  cursor:pointer;
+}
+
+.customizer-body{
+  overflow:auto;
+  overscroll-behavior:contain;
+  padding:16px 18px 20px;
+  scrollbar-color:#70526f #181421;
+}
+
+.customizer-field{margin-bottom:14px;}
+.customizer-field label{
+  display:block;
+  margin-bottom:5px;
+  font-weight:600;
+  font-size:13px;
+}
+
+.customizer-field input,
+.customizer-field textarea,
+.customizer-field select{
+  width:100%;
+  padding:10px 11px;
+  color:#fff4f9;
+  background:#0f0d17;
+  border:1px solid #644b61;
+  border-radius:8px;
+  outline-offset:2px;
+  font:inherit;
+  color-scheme:dark;
+}
+
+.customizer-field input{min-height:42px;}
+.customizer-field textarea{
+  min-height:170px;
+  resize:vertical;
+  line-height:1.65;
+}
+
+.customizer-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.customizer-actions{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin-top:4px;
+}
+
+.customizer-actions button{
+  min-height:44px;
+  flex:1;
+  padding:8px 12px;
+  border:1px solid #846178;
+  border-radius:8px;
+  background:#35243a;
+  color:#fff5fa;
+  font:650 13px system-ui,"PingFang SC",sans-serif;
+  cursor:pointer;
+}
+
+.customizer-actions .primary{
+  grid-column:1/-1;
+  color:#28101f;
+  background:#f3b6d7;
+  border-color:#f3b6d7;
+}
+
+.customizer-actions button:hover:not(:disabled){filter:brightness(1.12);}
+.customizer-actions button:disabled{opacity:.6;cursor:wait;}
+
+.customizer-status{
+  min-height:1.5em;
+  margin:10px 0 0;
+  color:#e8cfe2;
+  font-size:12px;
+}
+
+.customizer-status[data-state="error"]{color:#ffb0bd;}
+
+@media (max-width:600px){
+  #customizer{
+    inset:0;
+    width:100%;
+    border:0;
+    border-radius:0;
+  }
+  .customizer-head{padding-top:max(16px,env(safe-area-inset-top));}
+  .customizer-body{padding-bottom:max(24px,env(safe-area-inset-bottom));}
+  .customizer-grid{grid-template-columns:1fr;}
+  .poem-copy .wish-signature{text-align:center;}
+}
